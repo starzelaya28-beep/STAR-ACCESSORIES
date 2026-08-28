@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Star Accessories | Brilla con tu propio estilo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header class="navbar">
+
+        <div class="logo">
+            ✦ STAR <span>ACCESSORIES</span>
+        </div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#coleccion">Colección</a>
+            <a href="#categorias">Categorías</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#galeria">Galería</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <button class="cart-button" onclick="mostrarCarrito()">
+            🛍️ Carrito <span id="contador">0</span>
+        </button>
+
+    </header>
+
+
+    <!-- PORTADA -->
+    <section id="inicio" class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">BIENVENIDA A</p>
+
+            <h1>STAR<br><span>ACCESSORIES</span></h1>
+
+            <p>
+                Accesorios que hacen brillar
+                tu estilo único.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#coleccion" class="btn-primary">
+                    Ver colección ✨
+                </a>
+
+                <a href="#nosotros" class="btn-secondary">
+                    Conócenos
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORÍAS -->
+    <section id="categorias" class="categories">
+
+        <div class="section-title">
+            <p>DESCUBRE NUESTRO ESTILO</p>
+            <h2>Compra por categoría</h2>
+        </div>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <div class="category-icon">📿</div>
+                <h3>Cadenas</h3>
+                <p>Detalles que destacan tu estilo.</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">✨</div>
+                <h3>Aretes</h3>
+                <p>Pequeños detalles, gran diferencia.</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">🤍</div>
+                <h3>Pulseras</h3>
+                <p>Elegancia para cada ocasión.</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">💍</div>
+                <h3>Anillos</h3>
+                <p>Un toque especial para ti.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COLECCIÓN -->
+    <section id="coleccion" class="products">
+
+        <div class="section-title">
+            <p>NUESTRA COLECCIÓN</p>
+            <h2>Productos destacados</h2>
+        </div>
+
+        <div class="product-container">
+
+            <article class="product-card">
+
+                <div class="product-image">
+    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=85" alt="Cadena Star">
+</div>
+
+                <div class="product-info">
+                    <span>CADENAS</span>
+                    <h3>Cadena Star</h3>
+                    <p>Diseño elegante y delicado.</p>
+
+                    <div class="product-bottom">
+                        <strong>L 250.00</strong>
+
+                        <button onclick="agregarCarrito('Cadena Star', 250)">
+                            + Agregar
+                        </button>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <article class="product-card">
+
+                <div class="product-image">
+    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=85" alt="Aretes Luna">
+</div>
+
+                <div class="product-info">
+                    <span>ARETES</span>
+                    <h3>Aretes Luna</h3>
+                    <p>Un diseño moderno y femenino.</p>
+
+                    <div class="product-bottom">
+                        <strong>L 180.00</strong>
+
+                        <button onclick="agregarCarrito('Aretes Luna', 180)">
+                            + Agregar
+                        </button>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <article class="product-card">
+
+                <div class="product-image">
+    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=85" alt="Pulsera Shine">
+</div>
+
+                <div class="product-info">
+                    <span>PULSERAS</span>
+                    <h3>Pulsera Shine</h3>
+                    <p>Perfecta para complementar tu look.</p>
+
+                    <div class="product-bottom">
+                        <strong>L 200.00</strong>
+
+                        <button onclick="agregarCarrito('Pulsera Shine', 200)">
+                            + Agregar
+                        </button>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <article class="product-card">
+
+                <div class="product-image">
+    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=85" alt="Anillo Star">
+</div>
+
+                <div class="product-info">
+                    <span>ANILLOS</span>
+                    <h3>Anillo Star</h3>
+                    <p>Un detalle sencillo y especial.</p>
+
+                    <div class="product-bottom">
+                        <strong>L 150.00</strong>
+
+                        <button onclick="agregarCarrito('Anillo Star', 150)">
+                            + Agregar
+                        </button>
+                    </div>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="about">
+
+        <div class="about-text">
+
+            <p class="small-title">CONOCE NUESTRA HISTORIA</p>
+
+            <h2>Más que un accesorio,<br>
+                una forma de <span>brillar.</span>
+            </h2>
+
+            <p>
+                En Star Accessories creemos que los pequeños
+                detalles pueden transformar cualquier estilo.
+            </p>
+
+            <p>
+                Nuestra colección está pensada para personas
+                que quieren expresar su personalidad a través
+                de accesorios modernos, delicados y especiales.
+            </p>
+
+            <a href="#contacto" class="btn-primary">
+                Contáctanos
+            </a>
+
+        </div>
+
+        <div class="about-decoration">
+            ✦
+        </div>
+
+    </section>
+
+
+    <!-- GALERÍA -->
+     <section id="galeria" class="gallery">
+
+    <div class="section-title">
+        <p>INSPÍRATE</p>
+        <h2>Nuestra galería</h2>
+        <span>Descubre algunos de nuestros accesorios favoritos ✨</span>
+    </div>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=85"
+                 alt="Collar elegante">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=85"
+                 alt="Aretes elegantes">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=85"
+                 alt="Pulsera elegante">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=85"
+                 alt="Anillo elegante">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=800&q=85"
+                 alt="Accesorios dorados">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1598560912005-59a0a6b8f9a6?auto=format&fit=crop&w=800&q=85"
+                 alt="Joyeria femenina">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=85"
+                 alt="Colección de joyería">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=85"
+                 alt="Joyas y accesorios">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=800&q=85"
+                 alt="Accesorios de moda">
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contact">
+
+        <div class="section-title">
+            <p>ESTAMOS PARA TI</p>
+            <h2>Contáctanos</h2>
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h3>¿Tienes alguna pregunta?</h3>
+
+                <p>
+                    Escríbenos y estaremos encantados
+                    de ayudarte.
+                </p>
+
+                <p>📱 WhatsApp: +504 0000-0000</p>
+                <p>📸 Instagram: @staraccessories</p>
+                <p>📧 Email: staraccessories@gmail.com</p>
+
+            </div>
+
+
+            <form class="contact-form">
+
+                <input type="text" placeholder="Tu nombre">
+
+                <input type="email" placeholder="Tu correo">
+
+                <textarea placeholder="Escribe tu mensaje"></textarea>
+
+                <button type="submit">
+                    Enviar mensaje ✨
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <div class="logo">
+            ✦ STAR <span>ACCESSORIES</span>
+        </div>
+
+        <p>Brilla con tu propio estilo ✨</p>
+
+        <p class="copyright">
+            © 2026 Star Accessories
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
